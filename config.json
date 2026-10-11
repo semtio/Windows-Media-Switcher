@@ -1,6 +1,6 @@
 {
-  "SelectedTargetType": "session",
-  "SelectedTargetId": "chrome.exe",
+  "SelectedTargetType": "process",
+  "SelectedTargetId": "AIMP.exe",
   "ToggleOnStartup": true,
   "ToggleOnTrayClick": true,
   "PauseOtherTargetsOnSelection": true,
